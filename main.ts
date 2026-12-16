@@ -10,4 +10,4 @@ writeFileSync(`${out}/dossier.json`, buildDossier(out, {
   game_max_files: 993,
   game_max_bytes: 50331648,
 }));
-console.log('Twin Windows dossier written to', out);
+console.log('Twin Windows dossier written to', out, '(3 scenes, 27 differences)');
